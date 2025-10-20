@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.vscode/
+rfid_project.db
+service_account_credentials.json
